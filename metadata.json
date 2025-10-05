@@ -1,0 +1,5 @@
+{
+  "name": "Gerador de Roteiro Viral para TikTok",
+  "description": "Uma aplicação web para gerar roteiros de vendas virais para TikTok, incluindo prompts para geração de vídeo com IA (VEO3) e imagens. O usuário envia fotos do produto e da influenciadora e seleciona estilos para receber um pacote de produção completo.",
+  "requestFramePermissions": []
+}
